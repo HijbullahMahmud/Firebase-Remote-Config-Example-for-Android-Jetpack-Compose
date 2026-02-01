@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "202317263591",
+    "project_id": "fir-configandroidtest",
+    "storage_bucket": "fir-configandroidtest.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:202317263591:android:2bda6e1d75bebd34ec2842",
+        "android_client_info": {
+          "package_name": "com.agl.firebaseconfigandroid"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBcIYyqNYHsJtUlOj9EuHag4ZJ3if8o6AM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
